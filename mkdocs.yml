@@ -54,6 +54,7 @@ nav:
       - 方案对比与选型: 关于/方案对比与选型.md
       - 操作手册: 关于/操作手册.md
       - GitHub 能做什么: 关于/GitHub能做什么.md
+      - 博客搭建方案: 关于/博客搭建方案.md
   - 博客: https://suixinhub.github.io/blog/
 
 markdown_extensions:
