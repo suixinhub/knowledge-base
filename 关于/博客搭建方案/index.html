@@ -1,0 +1,3299 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="个人知识管理与沉淀">
+      
+      
+      
+        <link rel="canonical" href="https://suixinhub.github.io/knowledge-base/%E5%85%B3%E4%BA%8E/%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E6%96%B9%E6%A1%88/">
+      
+      
+        <link rel="prev" href="../GitHub%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88/">
+      
+      
+        <link rel="next" href="../%E5%8D%9A%E5%AE%A2%E5%86%99%E4%BD%9C%E4%B8%8E%E7%AE%A1%E7%90%86%E6%89%8B%E5%86%8C/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>博客搭建方案 - 个人知识库</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="个人知识库" class="md-header__button md-logo" aria-label="个人知识库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            个人知识库
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              博客搭建方案
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="亮色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="亮色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/suixinhub/knowledge-base" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    suixinhub/knowledge-base
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../%E4%BE%9B%E5%BA%94%E9%93%BE%E5%8C%85%E8%A3%85/" class="md-tabs__link">
+          
+  
+  
+  供应链包装
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../%E8%87%AA%E5%AA%92%E4%BD%93%E8%BF%90%E8%90%A5/" class="md-tabs__link">
+          
+  
+  
+  自媒体运营
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../%E8%B5%84%E6%96%99/" class="md-tabs__link">
+          
+  
+  
+  资料
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  关于本库
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://suixinhub.github.io/blog/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  博客
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="个人知识库" class="md-nav__button md-logo" aria-label="个人知识库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    个人知识库
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/suixinhub/knowledge-base" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    suixinhub/knowledge-base
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    供应链包装
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    供应链包装
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E4%BE%9B%E5%BA%94%E9%93%BE%E5%8C%85%E8%A3%85/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E4%BE%9B%E5%BA%94%E9%93%BE%E5%8C%85%E8%A3%85/%E5%8C%85%E8%A3%85%E4%B8%BB%E6%95%B0%E6%8D%AE%E6%B8%85%E5%8D%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E6%B5%81%E8%BD%AC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    包装主数据清单与数据流转
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E4%BE%9B%E5%BA%94%E9%93%BE%E5%8C%85%E8%A3%85/%E5%8C%85%E8%A3%85%E4%B8%9A%E5%8A%A1%E6%B5%81%E4%B8%8E%E6%95%B0%E6%8D%AE%E6%B5%81%E8%AE%BE%E8%AE%A1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    包装业务流与数据流设计
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    自媒体运营
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    自媒体运营
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%87%AA%E5%AA%92%E4%BD%93%E8%BF%90%E8%90%A5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%87%AA%E5%AA%92%E4%BD%93%E8%BF%90%E8%90%A5/B%E7%AB%99%E9%80%89%E5%93%81%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B站选品分析报告
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%87%AA%E5%AA%92%E4%BD%93%E8%BF%90%E8%90%A5/B%E7%AB%99%E5%86%85%E5%AE%B9%E6%94%B9%E9%80%A0%E6%89%A7%E8%A1%8C%E6%B8%85%E5%8D%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B站内容改造执行清单
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%87%AA%E5%AA%92%E4%BD%93%E8%BF%90%E8%90%A5/B%E7%AB%99%E6%95%B0%E6%8D%AE%E8%B7%9F%E8%B8%AA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B站数据跟踪（每日自动更新）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    资料
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    资料
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%B5%84%E6%96%99/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%B5%84%E6%96%99/%E9%AB%98%E6%80%A7%E4%BB%B7%E6%AF%94%E4%BA%BA%E7%94%9F%E6%8C%87%E5%8D%97/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高性价比人生指南
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于本库
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    关于本库
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E5%8E%9F%E7%90%86%E4%B8%8E%E6%9E%B6%E6%9E%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    原理与架构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%96%B9%E6%A1%88%E5%AF%B9%E6%AF%94%E4%B8%8E%E9%80%89%E5%9E%8B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    方案对比与选型
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    操作手册
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GitHub%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GitHub 能做什么
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    博客搭建方案
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    博客搭建方案
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一部分：方案设计
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第一部分：方案设计">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 需求与约束
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 关键决策：静态博客 vs 动态博客
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 关键决策：托管方式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 最终方案
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 与知识库的关联方式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二部分：蓝图方案
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第二部分：蓝图方案">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 目录结构蓝图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 实施路线图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 关键技术选型
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第三部分：原理架构
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第三部分：原理架构">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 核心思想：内容与呈现彻底分离
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 三层架构与数据流
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-hugo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Hugo 构建内部流程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 子路径部署的原理（关键）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 自动部署工作流原理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 两个站点如何互相跳转
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第四部分：操作手册
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第四部分：操作手册">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 环境准备
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 创建站点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 安装主题
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 配置站点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 编写内容
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#46" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6 日常发布流程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#47" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7 部署配置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#48" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8 踩坑记录（真实遇到的问题）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.8 踩坑记录（真实遇到的问题）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-v60-hugo-0171" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坑 1：主题 v6.0 与 Hugo 0.171 不兼容
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-partial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坑 2：主题内部 partial 路径前缀重复
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3sitesocial-else" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坑 3：site.Social 在 else 分支被触发
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4baseurl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坑 4：首次部署失败——baseURL 为空
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#49" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9 故障排查速查
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#410" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10 手机访问
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第五部分：验证结果
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第五部分：验证结果">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 本地构建
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 链接正确性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 线上实测
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第六部分：方案价值总结
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第六部分：方案价值总结">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 最终成果
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 这套方案解决了什么
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 后续可扩展方向
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        附录：常用命令速查
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E5%8D%9A%E5%AE%A2%E5%86%99%E4%BD%9C%E4%B8%8E%E7%AE%A1%E7%90%86%E6%89%8B%E5%86%8C/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    博客写作与管理手册
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://suixinhub.github.io/blog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    博客
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一部分：方案设计
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第一部分：方案设计">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 需求与约束
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 关键决策：静态博客 vs 动态博客
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 关键决策：托管方式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 最终方案
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 与知识库的关联方式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二部分：蓝图方案
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第二部分：蓝图方案">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 目录结构蓝图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 实施路线图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 关键技术选型
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第三部分：原理架构
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第三部分：原理架构">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 核心思想：内容与呈现彻底分离
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 三层架构与数据流
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-hugo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Hugo 构建内部流程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 子路径部署的原理（关键）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 自动部署工作流原理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 两个站点如何互相跳转
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第四部分：操作手册
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第四部分：操作手册">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 环境准备
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 创建站点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 安装主题
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 配置站点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 编写内容
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#46" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6 日常发布流程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#47" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7 部署配置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#48" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8 踩坑记录（真实遇到的问题）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.8 踩坑记录（真实遇到的问题）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-v60-hugo-0171" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坑 1：主题 v6.0 与 Hugo 0.171 不兼容
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-partial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坑 2：主题内部 partial 路径前缀重复
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3sitesocial-else" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坑 3：site.Social 在 else 分支被触发
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4baseurl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坑 4：首次部署失败——baseURL 为空
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#49" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9 故障排查速查
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#410" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10 手机访问
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第五部分：验证结果
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第五部分：验证结果">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 本地构建
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 链接正确性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 线上实测
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第六部分：方案价值总结
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第六部分：方案价值总结">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 最终成果
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 这套方案解决了什么
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 后续可扩展方向
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        附录：常用命令速查
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">个人博客搭建：方案设计与实施全记录<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p>本文档整合<strong>方案设计、蓝图方案、原理架构、操作手册</strong>四部分，完整记录从零搭建一个 Hugo 静态博客并上线 GitHub Pages 的全过程。</p>
+<p>搭建时间：2026-12-06｜技术栈：Hugo 0.171.1 + PaperMod v8.0 + GitHub Actions + GitHub Pages</p>
+<p>线上地址：<a href="https://suixinhub.github.io/blog/">https://suixinhub.github.io/blog/</a>｜仓库：<a href="https://github.com/suixinhub/blog">https://github.com/suixinhub/blog</a></p>
+</blockquote>
+<hr />
+<h2 id="_2">第一部分：方案设计<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h3 id="11">1.1 需求与约束<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>需求</th>
+<th>约束条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内容形式</td>
+<td>Markdown 写作，专注内容不折腾排版</td>
+<td>已有知识库用 MkDocs，需保持独立</td>
+</tr>
+<tr>
+<td>访问范围</td>
+<td>手机、外网随时可访问</td>
+<td>家用宽带无公网 IP，路由器不便改配置</td>
+</tr>
+<tr>
+<td>运维成本</td>
+<td>越低越好，不想天天维护服务器</td>
+<td>无管理员权限，winget 不可用</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>尽量免费</td>
+<td>不购买云服务器</td>
+</tr>
+<tr>
+<td>可持续性</td>
+<td>电脑关机后网站仍需可访问</td>
+<td>排除"本机起服务"方案</td>
+</tr>
+<tr>
+<td>关联性</td>
+<td>与现有知识库互相跳转</td>
+<td>两站独立，互不影响</td>
+</tr>
+</tbody>
+</table>
+<h3 id="12-vs">1.2 关键决策：静态博客 vs 动态博客<a class="headerlink" href="#12-vs" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>                    静态博客                          动态博客
+                ┌────────────────┐              ┌────────────────┐
+  写作          │  写 .md 文件    │              │  网页后台编辑器 │
+                └───────┬────────┘              └───────┬────────┘
+                        ▼                               ▼
+  构建          │  编译成 HTML    │              │ PHP 实时渲染   │
+                └───────┬────────┘              └───────┬────────┘
+                        ▼                               ▼
+  运行          │ 纯静态文件托管 │              │ 服务器+数据库  │
+                └────────────────┘              └────────────────┘
+   安全性        极高（无攻击面）                  需持续打补丁
+   速度          极快（CDN 分发）                  取决于服务器
+   维护          几乎为零                          需管数据库/备份
+   成本          免费                              服务器月费
+</code></pre></div>
+<p><strong>选择静态博客</strong>，理由：</p>
+<ol>
+<li><strong>无安全风险</strong>：没有数据库、没有后台登录，天然免疫 SQL 注入、后台爆破等常见攻击。</li>
+<li><strong>速度极快</strong>：纯 HTML 文件经 CDN 分发，手机 4G 下也能秒开。</li>
+<li><strong>零成本</strong>：GitHub Pages 免费托管，不需要买服务器。</li>
+<li><strong>可长期保存</strong>：<code>.md</code> 是纯文本，十年后任何编辑器都能打开，不被任何厂商绑定。</li>
+</ol>
+<h3 id="13">1.3 关键决策：托管方式<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
+<p>这是整个方案最核心的分叉。四个候选方案实测对比：</p>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th>要域名</th>
+<th>要账号</th>
+<th>电脑需开机</th>
+<th>网址会变</th>
+<th>费用</th>
+<th>可持续性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>本机服务器</strong></td>
+<td>不需要</td>
+<td>不需要</td>
+<td><strong>需要</strong></td>
+<td>局域网 IP 会变</td>
+<td>免费</td>
+<td>差</td>
+</tr>
+<tr>
+<td><strong>Cloudflare 快速隧道</strong></td>
+<td>不需要</td>
+<td>不需要</td>
+<td><strong>需要</strong></td>
+<td>每次重启都变</td>
+<td>免费</td>
+<td>差</td>
+</tr>
+<tr>
+<td><strong>Cloudflare 固定隧道</strong></td>
+<td>需要</td>
+<td>需要</td>
+<td><strong>需要</strong></td>
+<td>不变</td>
+<td>域名年费</td>
+<td>中</td>
+</tr>
+<tr>
+<td><strong>GitHub Pages</strong></td>
+<td>不需要</td>
+<td>需要（免费）</td>
+<td><strong>不需要</strong></td>
+<td>不变</td>
+<td><strong>免费</strong></td>
+<td><strong>优</strong></td>
+</tr>
+<tr>
+<td>路由器端口映射</td>
+<td>不需要</td>
+<td>不需要</td>
+<td>需要</td>
+<td>固定但难记</td>
+<td>免费</td>
+<td>差</td>
+</tr>
+</tbody>
+</table>
+<p><strong>选择 GitHub Pages</strong>，因为它唯一同时满足"电脑关机仍可访问"和"网址永久不变"：</p>
+<ul>
+<li>前三种方案本质都是<strong>把网站跑在你自己的电脑上</strong>——你关机、睡觉、断网，别人就访问不了。个人博客最怕的就是这个。</li>
+<li>GitHub Pages 由 GitHub 的服务器托管，天然 7×24 在线，且自带 HTTPS。</li>
+</ul>
+<h3 id="14">1.4 最终方案<a class="headerlink" href="#14" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>┌─────────────────────────────────────────────────────────────────┐
+│  写作端（你的电脑）                                              │
+│                                                                 │
+│   content/posts/*.md   ← 用 Markdown 写文章                      │
+│   hugo.yaml            ← 站点配置                                │
+│   git push             ← 一条命令发布                            │
+└────────────────────────────┬────────────────────────────────────┘
+                             │
+                             ▼
+┌─────────────────────────────────────────────────────────────────┐
+│  构建端（GitHub Actions 云端机器）                               │
+│                                                                 │
+│   检测到 push → 安装 Hugo → hugo --minify → 产出 public/         │
+└────────────────────────────┬────────────────────────────────────┘
+                             │
+                             ▼
+┌─────────────────────────────────────────────────────────────────┐
+│  托管端（GitHub Pages）                                          │
+│                                                                 │
+│   https://suixinhub.github.io/blog/    ← 全球 CDN，永久在线       │
+└─────────────────────────────────────────────────────────────────┘
+</code></pre></div>
+<h3 id="15">1.5 与知识库的关联方式<a class="headerlink" href="#15" title="Permanent link">&para;</a></h3>
+<p>现有知识库（MkDocs）已在 <code>https://suixinhub.github.io/knowledge-base/</code> 运行。关联方式有三个候选：</p>
+<table>
+<thead>
+<tr>
+<th>方式</th>
+<th>做法</th>
+<th>评价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A. 独立站点互相跳转</strong></td>
+<td>博客独立仓库，两边导航各加一个外链</td>
+<td><strong>采用</strong>。两站完全独立，互不影响，构建链路简单</td>
+</tr>
+<tr>
+<td>B. 博客挂知识库子路径</td>
+<td>把 Hugo 产物嵌进 MkDocs 目录</td>
+<td>需混合两套构建系统，主题冲突风险高</td>
+</tr>
+<tr>
+<td>C. 知识库内容并入博客</td>
+<td>全部 Markdown 迁移改造</td>
+<td>工作量大，且要放弃现有 MkDocs 站点</td>
+</tr>
+</tbody>
+</table>
+<p>采用 <strong>A</strong>：两站各自独立构建，通过导航外链互相跳转。好处是任一站出问题不影响另一站，且各自可以用最适合自己的工具。</p>
+<hr />
+<h2 id="_3">第二部分：蓝图方案<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<h3 id="21">2.1 目录结构蓝图<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>myblog/                          ← Hugo 站点根目录（Git 仓库）
+├── hugo.yaml                    ← 站点配置（标题/导航/主题参数）
+├── .gitignore                   ← 忽略 public/ 等构建产物
+├── .github/
+│   └── workflows/
+│       └── deploy.yml           ← 自动部署工作流（核心）
+├── content/                     ← 【你写的】内容源
+│   ├── posts/                   ← 文章
+│   │   ├── hello-world.md
+│   │   └── hugo-guide.md
+│   ├── archives.md              ← 归档页
+│   └── about.md                 ← 关于页
+├── themes/
+│   └── PaperMod/                ← 主题（119 个文件，随仓库提交）
+└── public/                      ← 【机器生成】构建产物（不入库）
+</code></pre></div>
+<p><strong>只有两个目录需要你关心</strong>：</p>
+<ul>
+<li><code>content/</code> —— 写文章的地方</li>
+<li><code>hugo.yaml</code> —— 改站点标题、导航的地方</li>
+</ul>
+<p>其他都是机器管理的。</p>
+<h3 id="22">2.2 实施路线图<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
+<p>整个搭建分六个阶段，每个阶段都有明确的验收标准：</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>任务</th>
+<th>验收标准</th>
+<th>实际耗时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>安装 Hugo</td>
+<td><code>hugo version</code> 输出版本号</td>
+<td>2 分钟</td>
+</tr>
+<tr>
+<td>2</td>
+<td>创建站点 + 装主题</td>
+<td><code>hugo.yaml</code> 就位，主题文件存在</td>
+<td>5 分钟</td>
+</tr>
+<tr>
+<td>3</td>
+<td>编写内容与配置</td>
+<td><code>hugo</code> 构建成功，页面数量 &gt; 0</td>
+<td>10 分钟</td>
+</tr>
+<tr>
+<td>4</td>
+<td>本地预览</td>
+<td><code>http://127.0.0.1:1313/</code> 返回 200</td>
+<td>1 分钟</td>
+</tr>
+<tr>
+<td>5</td>
+<td>推送 GitHub + 启用 Pages</td>
+<td>Actions 构建成功</td>
+<td>5 分钟</td>
+</tr>
+<tr>
+<td>6</td>
+<td>线上验证</td>
+<td>线上各页面均返回 200</td>
+<td>2 分钟</td>
+</tr>
+</tbody>
+</table>
+<h3 id="23">2.3 关键技术选型<a class="headerlink" href="#23" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>组件</th>
+<th>选择</th>
+<th>版本</th>
+<th>选型理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>静态生成器</td>
+<td><strong>Hugo</strong></td>
+<td>0.171.1 extended</td>
+<td>单文件二进制，免安装；构建极快（904ms/25 页）；Go 生态稳定</td>
+</tr>
+<tr>
+<td>主题</td>
+<td><strong>PaperMod</strong></td>
+<td>v8.0</td>
+<td>轻量、中文友好、无外部依赖；支持明暗主题、阅读时间、目录</td>
+</tr>
+<tr>
+<td>托管</td>
+<td><strong>GitHub Pages</strong></td>
+<td>—</td>
+<td>免费、永久在线、自带 HTTPS、全球 CDN</td>
+</tr>
+<tr>
+<td>CI/CD</td>
+<td><strong>GitHub Actions</strong></td>
+<td>—</td>
+<td>推送即发布，无需本地构建后上传</td>
+</tr>
+<tr>
+<td>版本管理</td>
+<td><strong>Git</strong></td>
+<td>2.55.0</td>
+<td>文章有完整历史，可回滚</td>
+</tr>
+</tbody>
+</table>
+<p><strong>为什么选 Hugo 而不是 Hexo</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>对比项</th>
+<th>Hugo</th>
+<th>Hexo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>依赖</td>
+<td>单文件二进制，零依赖</td>
+<td>需 Node.js + npm，依赖树大</td>
+</tr>
+<tr>
+<td>安装</td>
+<td>解压即用</td>
+<td><code>npm install</code> 可能遇到网络/版本问题</td>
+</tr>
+<tr>
+<td>构建速度</td>
+<td>极快（Go 原生并发）</td>
+<td>较慢（JS 单线程）</td>
+</tr>
+<tr>
+<td>主题生态</td>
+<td>丰富</td>
+<td>更丰富（国内主题多）</td>
+</tr>
+</tbody>
+</table>
+<p>Hexo 的优势是中文主题更多，但依赖 Node 环境；Hugo 零依赖更适合"不想折腾"的需求。</p>
+<p><strong>为什么选 extended 版</strong>：PaperMod 使用 SCSS 编译样式，必须用 extended 版（普通版无 SCSS 支持）。</p>
+<hr />
+<h2 id="_4">第三部分：原理架构<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 核心思想：内容与呈现彻底分离<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>      你写的（源）                    机器生成的（产物）
+┌─────────────────────┐         ┌─────────────────────┐
+│   .md 纯文本         │  ───▶   │   HTML + CSS + JS   │
+│                     │  构建   │                     │
+│  长期保存、版本可控  │         │  随时可丢弃重建      │
+└─────────────────────┘         └─────────────────────┘
+</code></pre></div>
+<p>这个分离带来三个后果，也是整个系统的价值来源：</p>
+<ol>
+<li><strong>内容不会死</strong>。<code>.md</code> 是纯文本，十年后任何编辑器都能打开，不依赖任何厂商。</li>
+<li><strong>样式可随时换</strong>。改一行配置就能换主题，所有页面一起变，内容一个字都不用动。</li>
+<li><strong>产物可随时丢弃</strong>。网站坏了不怕，源文件在，重新构建一次就恢复。</li>
+</ol>
+<h3 id="32">3.2 三层架构与数据流<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>┌──────────────────────────────────────────────────────────────┐
+│  第一层：内容源（Git 仓库 main 分支）                          │
+│                                                              │
+│   content/posts/*.md    ← 文章正文（Markdown + Front Matter）  │
+│   hugo.yaml             ← 站点配置、导航、主题参数            │
+│   themes/PaperMod/      ← 主题模板（决定页面长什么样）         │
+│   .github/workflows/    ← 部署流水线定义                       │
+│                                                              │
+│   特点：纯文本、可 diff、可回滚、任何编辑器可读写              │
+└───────────────────────────┬──────────────────────────────────┘
+                            │ git push 触发
+                            ▼
+┌──────────────────────────────────────────────────────────────┐
+│  第二层：构建（GitHub Actions 云端 Ubuntu 机器）              │
+│                                                              │
+│   actions/checkout        ← 拉取仓库代码                       │
+│   actions-hugo            ← 安装 Hugo 0.171.1 extended        │
+│   hugo --minify           ← 编译：.md + 模板 → HTML            │
+│   actions/upload-pages-artifact  ← 打包 public/ 目录           │
+│                                                              │
+│   输入：Markdown + 配置 + 主题                                │
+│   输出：public/（25 个页面、33 个文件，压缩后）                │
+└───────────────────────────┬──────────────────────────────────┘
+                            │ 产物上传
+                            ▼
+┌──────────────────────────────────────────────────────────────┐
+│  第三层：托管（GitHub Pages 全球 CDN）                        │
+│                                                              │
+│   actions/deploy-pages    ← 发布到 Pages 环境                  │
+│   https://suixinhub.github.io/blog/   ← 永久在线               │
+│                                                              │
+│   特点：7×24 在线、自带 HTTPS、全球 CDN 加速、电脑关机无影响   │
+└──────────────────────────────────────────────────────────────┘
+</code></pre></div>
+<h3 id="33-hugo">3.3 Hugo 构建内部流程<a class="headerlink" href="#33-hugo" title="Permanent link">&para;</a></h3>
+<p><code>hugo --minify</code> 这一条命令背后发生了什么：</p>
+<div class="highlight"><pre><span></span><code>content/posts/hello-world.md
+        │
+        ├─ 解析 Front Matter（YAML 头）───▶ title / date / tags / categories
+        │
+        ├─ Markdown → HTML（Goldmark 渲染器）
+        │
+        ├─ 套用主题模板 layouts/
+        │    ├─ _default/single.html    ← 文章页骨架
+        │    ├─ partials/head.html      ← &lt;head&gt; 内容
+        │    ├─ partials/header.html    ← 顶部导航
+        │    └─ partials/footer.html    ← 页脚
+        │
+        ├─ 注入配置 hugo.yaml
+        │    ├─ baseURL   → 决定所有链接的前缀
+        │    ├─ menu      → 生成导航栏
+        │    └─ params    → 主题功能开关
+        │
+        ├─ 生成分类页（/tags/ /categories/）
+        ├─ 生成 RSS 订阅（/index.xml）
+        ├─ 生成 SEO 文件（sitemap.xml / robots.txt）
+        │
+        └─ 输出到 public/（--minify 压缩 HTML/CSS/JS）
+</code></pre></div>
+<h3 id="34">3.4 子路径部署的原理（关键）<a class="headerlink" href="#34" title="Permanent link">&para;</a></h3>
+<p>因为仓库名是 <code>blog</code> 而不是 <code>suixinhub.github.io</code>，网站挂在 <code>/blog/</code> 子路径下。这带来一个必须理解的问题：</p>
+<div class="highlight"><pre><span></span><code>baseURL: https://suixinhub.github.io/blog/
+                                      ↑
+                              所有内部链接都带这个前缀
+</code></pre></div>
+<p>Hugo 生成链接时会自动拼接 baseURL：</p>
+<table>
+<thead>
+<tr>
+<th>源文件</th>
+<th>生成的链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>content/about.md</code></td>
+<td><code>https://suixinhub.github.io/blog/about/</code></td>
+</tr>
+<tr>
+<td>CSS 资源</td>
+<td><code>/blog/assets/css/stylesheet.xxx.css</code></td>
+</tr>
+<tr>
+<td>文章页</td>
+<td><code>/blog/posts/hello-world/</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>如果 baseURL 配错会怎样</strong>：</p>
+<ul>
+<li>配成 <code>https://example.com/</code> → 所有链接指向不存在的域名，页面样式全丢</li>
+<li>配成 <code>/</code> 或空 → 链接变成 <code>/about/</code>，访问时 404（因为真实路径是 <code>/blog/about/</code>）</li>
+</ul>
+<p>这就是首次部署失败的根因（详见 4.6 踩坑记录）。</p>
+<h3 id="35">3.5 自动部署工作流原理<a class="headerlink" href="#35" title="Permanent link">&para;</a></h3>
+<p><code>.github/workflows/deploy.yml</code> 的两个 job 协作：</p>
+<div class="highlight"><pre><span></span><code>  push 到 main
+       │
+       ▼
+┌─────────────────┐
+│  job: build     │  ← 构建产物
+│                 │
+│  1. checkout    │  拉代码
+│  2. 装 Hugo      │  环境准备
+│  3. configure   │  设置 Pages 环境
+│  4. hugo --minify│  编译
+│  5. upload      │  产物打包
+└────────┬────────┘
+         │ needs: build（必须成功）
+         ▼
+┌─────────────────┐
+│  job: deploy    │  ← 发布上线
+│                 │
+│  deploy-pages   │  推送到 GitHub Pages
+└─────────────────┘
+</code></pre></div>
+<p>关键配置说明：</p>
+<div class="highlight"><pre><span></span><code><span class="nt">permissions</span><span class="p">:</span><span class="w">          </span><span class="c1"># 必须显式授权，否则部署会被拒</span>
+<span class="w">  </span><span class="nt">contents</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">read</span><span class="w">      </span><span class="c1"># 读代码</span>
+<span class="w">  </span><span class="nt">pages</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">write</span><span class="w">        </span><span class="c1"># 写 Pages</span>
+<span class="w">  </span><span class="nt">id-token</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">write</span><span class="w">     </span><span class="c1"># OIDC 身份令牌（部署必需）</span>
+
+<span class="nt">concurrency</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">group</span><span class="p">:</span><span class="w"> </span><span class="s">"pages"</span><span class="w">      </span><span class="c1"># 串行化部署</span>
+<span class="w">  </span><span class="nt">cancel-in-progress</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span><span class="w">   </span><span class="c1"># 不打断进行中的部署，避免半成品上线</span>
+</code></pre></div>
+<h3 id="36">3.6 两个站点如何互相跳转<a class="headerlink" href="#36" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>   ┌──────────────────────────────┐      ┌──────────────────────────────┐
+   │  知识库（MkDocs）             │      │  博客（Hugo）                 │
+   │  suixinhub.github.io/        │ ───▶ │  suixinhub.github.io/blog/   │
+   │  knowledge-base/             │      │                              │
+   │                              │ ◀─── │  导航栏「知识库」外链          │
+   │  导航「博客」外链             │      │  首页简介内嵌链接             │
+   └──────────────────────────────┘      └──────────────────────────────┘
+          mkdocs.yml nav                     hugo.yaml menu
+</code></pre></div>
+<p>两边各自在配置文件里加一个外链即可。GitHub Pages 的静态托管特性保证了这种跨站跳转零配置、零成本。</p>
+<hr />
+<h2 id="_5">第四部分：操作手册<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<h3 id="41">4.1 环境准备<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
+<p><strong>必需工具</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>版本</th>
+<th>用途</th>
+<th>安装方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hugo</td>
+<td>0.171.1 extended</td>
+<td>静态站点生成</td>
+<td>下载二进制解压到 <code>~/.local/bin</code></td>
+</tr>
+<tr>
+<td>Git</td>
+<td>2.55.0</td>
+<td>版本管理</td>
+<td>已装</td>
+</tr>
+</tbody>
+</table>
+<p><strong>安装 Hugo</strong>（免安装，解压即用）：</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># 下载</span>
+curl<span class="w"> </span>-fL<span class="w"> </span>-o<span class="w"> </span>hugo.zip<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">"https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_extended_0.171.1_windows-amd64.zip"</span>
+
+<span class="c1"># 解压到 PATH 中的目录（Windows 一般是 %USERPROFILE%\.local\bin，Linux/macOS 是 ~/.local/bin）</span>
+python<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import zipfile; zipfile.ZipFile('hugo.zip').extractall('.')"</span>
+<span class="c1"># 然后把解压出的 hugo 可执行文件所在目录加入 PATH</span>
+
+<span class="c1"># 验证</span>
+hugo<span class="w"> </span>version
+<span class="c1"># 应输出：hugo v0.171.1+extended windows/amd64</span>
+</code></pre></div>
+<h3 id="42">4.2 创建站点<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>&lt;你的工作目录&gt;<span class="w">        </span><span class="c1"># 例如 D:\projects</span>
+hugo<span class="w"> </span>new<span class="w"> </span>site<span class="w"> </span>myblog<span class="w"> </span>--format<span class="w"> </span>yaml
+</code></pre></div>
+<p>生成骨架：</p>
+<div class="highlight"><pre><span></span><code>myblog/
+├── archetypes/
+├── assets/
+├── content/
+├── data/
+├── i18n/
+├── layouts/
+├── static/
+├── themes/
+└── hugo.yaml
+</code></pre></div>
+<h3 id="43">4.3 安装主题<a class="headerlink" href="#43" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>myblog/themes
+curl<span class="w"> </span>-fL<span class="w"> </span>-o<span class="w"> </span>papermod.zip<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">"https://github.com/adityatelange/hugo-PaperMod/archive/refs/tags/v8.0.zip"</span>
+
+python<span class="w"> </span>-c<span class="w"> </span><span class="s2">"</span>
+<span class="s2">import zipfile, os</span>
+<span class="s2">zipfile.ZipFile('papermod.zip').extractall('.')</span>
+<span class="s2">os.rename('hugo-PaperMod-8.0', 'PaperMod')</span>
+<span class="s2">"</span>
+rm<span class="w"> </span>papermod.zip
+</code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">主题版本注意</p>
+<p>PaperMod v6.0 与 Hugo 0.171 不兼容（引用了已移除的 <code>.Site.Social</code> 字段）。<strong>必须用 v8.0</strong>。</p>
+</div>
+<h3 id="44">4.4 配置站点<a class="headerlink" href="#44" title="Permanent link">&para;</a></h3>
+<p><code>hugo.yaml</code> 核心配置：</p>
+<div class="highlight"><pre><span></span><code><span class="nt">baseURL</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://suixinhub.github.io/blog/</span><span class="w">   </span><span class="c1"># 必须与仓库名对应</span>
+<span class="nt">locale</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">zh-CN</span>
+<span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">我的博客</span>
+<span class="nt">theme</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PaperMod</span>
+
+<span class="nt">params</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">env</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">production</span>
+<span class="w">  </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">我的博客</span>
+<span class="w">  </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">用 Hugo 搭建的个人博客</span>
+<span class="w">  </span><span class="nt">author</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">博主</span>
+<span class="w">  </span><span class="c1"># 显式提供 social，避免主题回退到已移除的 site.Social 字段</span>
+<span class="w">  </span><span class="nt">social</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">twitter</span><span class="p">:</span><span class="w"> </span><span class="s">""</span>
+<span class="w">    </span><span class="nt">facebook_admin</span><span class="p">:</span><span class="w"> </span><span class="s">""</span>
+<span class="w">  </span><span class="nt">showReadingTime</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span><span class="w">      </span><span class="c1"># 显示阅读时间</span>
+<span class="w">  </span><span class="nt">showShareButtons</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span><span class="w">     </span><span class="c1"># 分享按钮</span>
+<span class="w">  </span><span class="nt">showBreadCrumbs</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span><span class="w">      </span><span class="c1"># 面包屑导航</span>
+<span class="w">  </span><span class="nt">showCodeCopyButtons</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span><span class="w">  </span><span class="c1"># 代码复制按钮</span>
+<span class="w">  </span><span class="nt">showTOC</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span><span class="w">              </span><span class="c1"># 文章目录</span>
+<span class="w">  </span><span class="nt">showWordCount</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span><span class="w">        </span><span class="c1"># 字数统计</span>
+<span class="w">  </span><span class="nt">defaultTheme</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">auto</span><span class="w">         </span><span class="c1"># 跟随系统明暗主题</span>
+
+<span class="w">  </span><span class="nt">homeInfoParams</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">Title</span><span class="p">:</span><span class="w"> </span><span class="s">"你好，欢迎来到我的博客"</span>
+<span class="w">    </span><span class="nt">Content</span><span class="p">:</span><span class="w"> </span><span class="s">"这里记录我的技术学习与生活点滴。系统性的知识沉淀请看我的</span><span class="nv"> </span><span class="s">[知识库](https://suixinhub.github.io/knowledge-base/)。"</span>
+
+<span class="c1"># 顶部导航</span>
+<span class="nt">menu</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">main</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">首页</span>
+<span class="w">      </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/</span>
+<span class="w">      </span><span class="nt">weight</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">10</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">归档</span>
+<span class="w">      </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/archives/</span>
+<span class="w">      </span><span class="nt">weight</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">20</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">标签</span>
+<span class="w">      </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/tags/</span>
+<span class="w">      </span><span class="nt">weight</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">30</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">关于</span>
+<span class="w">      </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/about/</span>
+<span class="w">      </span><span class="nt">weight</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">40</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">知识库</span>
+<span class="w">      </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://suixinhub.github.io/knowledge-base/</span>
+<span class="w">      </span><span class="nt">weight</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">50</span>
+</code></pre></div>
+<h3 id="45">4.5 编写内容<a class="headerlink" href="#45" title="Permanent link">&para;</a></h3>
+<p><strong>文章格式</strong>（Front Matter + 正文）：</p>
+<p><div class="highlight"><pre><span></span><code>---
+title: 文章标题
+date: 2026-12-06
+tags: [教程, Hugo]
+categories: [技术]
+<span class="gu">description: 一句话摘要</span>
+<span class="gu">---</span>
+
+<span class="gu">## 小标题</span>
+
+正文内容，支持 Markdown 语法。
+
+```bash
+hugo server
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>**新建文章**：
+
+```bash
+hugo new content content/posts/文章名.md
+</code></pre></div></p>
+<p><strong>特殊页面</strong>（<code>archives.md</code>）：</p>
+<div class="highlight"><pre><span></span><code>---
+title: 归档
+layout: archives
+<span class="gu">summary: 所有文章按时间归档</span>
+<span class="gu">---</span>
+</code></pre></div>
+<h3 id="46">4.6 日常发布流程<a class="headerlink" href="#46" title="Permanent link">&para;</a></h3>
+<p>这是你以后最常用的三步：</p>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>&lt;你的博客目录&gt;/myblog
+
+<span class="c1"># 1. 本地预览（可选）</span>
+hugo<span class="w"> </span>server
+<span class="c1"># 浏览器打开 http://localhost:1313，改文章自动刷新</span>
+
+<span class="c1"># 2. 提交</span>
+git<span class="w"> </span>add<span class="w"> </span>-A
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"新增文章：XXX"</span>
+
+<span class="c1"># 3. 推送（自动触发部署，约 1 分钟上线）</span>
+git<span class="w"> </span>push
+</code></pre></div>
+<p><strong>验证上线</strong>：</p>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://suixinhub.github.io/blog/
+<span class="c1"># 200 = 成功</span>
+</code></pre></div>
+<h3 id="47">4.7 部署配置<a class="headerlink" href="#47" title="Permanent link">&para;</a></h3>
+<p><strong><code>.gitignore</code></strong>（构建产物不入库）：</p>
+<div class="highlight"><pre><span></span><code>/public/
+/resources/_gen/
+.hugo_build.lock
+.DS_Store
+Thumbs.db
+</code></pre></div>
+<p><strong><code>.github/workflows/deploy.yml</code></strong>：</p>
+<div class="highlight"><pre><span></span><code><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">部署博客到 GitHub Pages</span>
+
+<span class="nt">on</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">push</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">branches</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">"main"</span><span class="p p-Indicator">]</span>
+<span class="w">  </span><span class="nt">workflow_dispatch</span><span class="p">:</span><span class="w">        </span><span class="c1"># 支持手动触发</span>
+
+<span class="nt">permissions</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">contents</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">read</span>
+<span class="w">  </span><span class="nt">pages</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">write</span>
+<span class="w">  </span><span class="nt">id-token</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">write</span>
+
+<span class="nt">concurrency</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">group</span><span class="p">:</span><span class="w"> </span><span class="s">"pages"</span>
+<span class="w">  </span><span class="nt">cancel-in-progress</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
+
+<span class="nt">jobs</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">build</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">runs-on</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ubuntu-latest</span>
+<span class="w">    </span><span class="nt">steps</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">检出代码</span>
+<span class="w">        </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">actions/checkout@v4</span>
+<span class="w">        </span><span class="nt">with</span><span class="p">:</span>
+<span class="w">          </span><span class="nt">submodules</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">recursive</span>
+<span class="w">          </span><span class="nt">fetch-depth</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">0</span>
+
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">安装 Hugo</span>
+<span class="w">        </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">peaceiris/actions-hugo@v3</span>
+<span class="w">        </span><span class="nt">with</span><span class="p">:</span>
+<span class="w">          </span><span class="nt">hugo-version</span><span class="p">:</span><span class="w"> </span><span class="s">'0.171.1'</span>
+<span class="w">          </span><span class="nt">extended</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">配置 GitHub Pages</span>
+<span class="w">        </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">actions/configure-pages@v5</span>
+
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">构建站点</span>
+<span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">hugo --minify</span>
+
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">上传产物</span>
+<span class="w">        </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">actions/upload-pages-artifact@v3</span>
+<span class="w">        </span><span class="nt">with</span><span class="p">:</span>
+<span class="w">          </span><span class="nt">path</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">./public</span>
+
+<span class="w">  </span><span class="nt">deploy</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">environment</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">github-pages</span>
+<span class="w">      </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">${{ steps.deployment.outputs.page_url }}</span>
+<span class="w">    </span><span class="nt">runs-on</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ubuntu-latest</span>
+<span class="w">    </span><span class="nt">needs</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">build</span>
+<span class="w">    </span><span class="nt">steps</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">发布到 GitHub Pages</span>
+<span class="w">        </span><span class="nt">id</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">deployment</span>
+<span class="w">        </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">actions/deploy-pages@v4</span>
+</code></pre></div>
+<p><strong>启用 Pages</strong>（通过 API）：</p>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span><span class="s2">"https://api.github.com/repos/suixinhub/blog/pages"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$TOKEN</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Accept: application/vnd.github+json"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-d<span class="w"> </span><span class="s1">'{"build_type":"workflow"}'</span>
+</code></pre></div>
+<p>或在网页端：Settings → Pages → Source 选 <strong>GitHub Actions</strong>。</p>
+<h3 id="48">4.8 踩坑记录（真实遇到的问题）<a class="headerlink" href="#48" title="Permanent link">&para;</a></h3>
+<p>搭建过程中实际踩了 4 个坑，这里完整记录以便日后参考。</p>
+<h4 id="1-v60-hugo-0171">坑 1：主题 v6.0 与 Hugo 0.171 不兼容<a class="headerlink" href="#1-v60-hugo-0171" title="Permanent link">&para;</a></h4>
+<p><strong>现象</strong>：</p>
+<div class="highlight"><pre><span></span><code>ERROR ... execute of template failed: template: partials/opengraph.html:52:11:
+executing "partials/opengraph.html" at &lt;site.Social&gt;:
+can't evaluate field Social in type interface {}
+</code></pre></div>
+<p><strong>原因</strong>：PaperMod v6.0 引用了 <code>.Site.Social</code> 字段，该字段在 Hugo 新版中已被移除。</p>
+<p><strong>解法</strong>：升级到 PaperMod v8.0。</p>
+<h4 id="2-partial">坑 2：主题内部 partial 路径前缀重复<a class="headerlink" href="#2-partial" title="Permanent link">&para;</a></h4>
+<p><strong>现象</strong>（升级到 v8.0 后）：</p>
+<div class="highlight"><pre><span></span><code>ERROR ... partial "partials/templates/_funcs/get-page-images" not found
+</code></pre></div>
+<p><strong>原因</strong>：主题用 <code>partial "partials/templates/..."</code> 调用，但文件实际在 <code>layouts/partials/templates/...</code>，前缀重复。</p>
+<p><strong>解法</strong>：修正 3 处引用：</p>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>themes/PaperMod/layouts/partials/templates
+sed<span class="w"> </span>-i<span class="w"> </span><span class="s1">'s|partial "partials/templates/_funcs/get-page-images"|partial "templates/_funcs/get-page-images"|g'</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>opengraph.html<span class="w"> </span>schema_json.html<span class="w"> </span>twitter_cards.html
+</code></pre></div>
+<h4 id="3sitesocial-else">坑 3：site.Social 在 else 分支被触发<a class="headerlink" href="#3sitesocial-else" title="Permanent link">&para;</a></h4>
+<p><strong>现象</strong>：v8.0 修复 partial 路径后，仍报 <code>.Site.Social</code> 错误。</p>
+<p><strong>原因</strong>：主题模板结构是：</p>
+<div class="highlight"><pre><span></span><code>{{- with site.Params.social }}
+    ...
+{{- else }}
+    {{- with site.Social }}   ← 只有 params.social 为空才走这里
+        ...
+{{- end }}
+</code></pre></div>
+<p>只要配置里<strong>存在</strong> <code>params.social</code>，就不会走到 else 分支里的废弃字段。</p>
+<p><strong>解法</strong>：在 <code>hugo.yaml</code> 的 params 下显式添加：</p>
+<div class="highlight"><pre><span></span><code><span class="nt">params</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">social</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">twitter</span><span class="p">:</span><span class="w"> </span><span class="s">""</span>
+<span class="w">    </span><span class="nt">facebook_admin</span><span class="p">:</span><span class="w"> </span><span class="s">""</span>
+</code></pre></div>
+<h4 id="4baseurl">坑 4：首次部署失败——baseURL 为空<a class="headerlink" href="#4baseurl" title="Permanent link">&para;</a></h4>
+<p><strong>现象</strong>：</p>
+<div class="highlight"><pre><span></span><code>ERROR error building site: failed to process "/posts/hugo-guide/index.html":
+"/tmp/hugo-transform-error3867629300:83:40":
+expected comma character or an array or object ending
+</code></pre></div>
+<p><strong>原因</strong>：工作流里写了</p>
+<div class="highlight"><pre><span></span><code><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">配置 GitHub Pages</span>
+<span class="w">  </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">actions/configure-pages@v5</span><span class="w">     </span><span class="c1"># ← 没有 id: pages</span>
+
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">构建站点</span>
+<span class="w">  </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"</span>
+<span class="w">  </span><span class="c1">#                                        ↑ steps.pages 未定义，输出为空</span>
+</code></pre></div>
+<p><code>steps.pages</code> 这个 id 根本没声明，所以 <code>${{ steps.pages.outputs.base_url }}</code> 展开为空字符串，<code>--baseURL "/"</code> 使 JSON-LD 结构化数据里的 URL 拼接出错，生成非法 JSON。</p>
+<p><strong>解法</strong>：移除对 action 输出的依赖，直接用 <code>hugo.yaml</code> 里的 baseURL：</p>
+<div class="highlight"><pre><span></span><code><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">构建站点</span>
+<span class="w">  </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">hugo --minify</span>
+</code></pre></div>
+<p><strong>教训</strong>：不要依赖 action 的输出除非确认它存在；baseURL 这类配置放在 <code>hugo.yaml</code> 里更可靠，本地和 CI 行为一致。</p>
+<h3 id="49">4.9 故障排查速查<a class="headerlink" href="#49" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>症状</th>
+<th>可能原因</th>
+<th>排查命令</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>推送后网站没更新</td>
+<td>Actions 构建失败</td>
+<td><code>curl -s "https://api.github.com/repos/suixinhub/blog/actions/runs?per_page=1"</code> 看 conclusion</td>
+</tr>
+<tr>
+<td>页面样式全丢</td>
+<td>baseURL 配错</td>
+<td>本地 <code>hugo</code> 后 <code>grep canonical public/index.html</code></td>
+</tr>
+<tr>
+<td>内部链接 404</td>
+<td>baseURL 缺少 <code>/blog/</code> 后缀</td>
+<td>检查 <code>hugo.yaml</code> 的 baseURL</td>
+</tr>
+<tr>
+<td>构建报 JSON 错误</td>
+<td>baseURL 为空导致 JSON-LD 非法</td>
+<td>看工作流是否传了错误的 <code>--baseURL</code></td>
+</tr>
+<tr>
+<td>主题报错</td>
+<td>主题版本与 Hugo 不匹配</td>
+<td><code>hugo version</code> 确认版本，用 PaperMod v8.0</td>
+</tr>
+<tr>
+<td>中文乱码</td>
+<td>文件编码非 UTF-8</td>
+<td>用编辑器另存为 UTF-8</td>
+</tr>
+</tbody>
+</table>
+<p><strong>查看 Actions 失败详情</strong>：</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># 1. 找到失败的 run</span>
+curl<span class="w"> </span>-s<span class="w"> </span><span class="s2">"https://api.github.com/repos/suixinhub/blog/actions/runs?per_page=3"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$TOKEN</span><span class="s2">"</span>
+
+<span class="c1"># 2. 看哪一步失败</span>
+curl<span class="w"> </span>-s<span class="w"> </span><span class="s2">"https://api.github.com/repos/suixinhub/blog/actions/runs/&lt;RUN_ID&gt;/jobs"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$TOKEN</span><span class="s2">"</span>
+
+<span class="c1"># 3. 下载完整日志</span>
+curl<span class="w"> </span>-sL<span class="w"> </span><span class="s2">"https://api.github.com/repos/suixinhub/blog/actions/runs/&lt;RUN_ID&gt;/logs"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$TOKEN</span><span class="s2">"</span><span class="w"> </span>-o<span class="w"> </span>logs.zip
+</code></pre></div>
+<h3 id="410">4.10 手机访问<a class="headerlink" href="#410" title="Permanent link">&para;</a></h3>
+<p><strong>直接访问线上地址</strong>（推荐）：</p>
+<div class="highlight"><pre><span></span><code>https://suixinhub.github.io/blog/
+</code></pre></div>
+<p>手机浏览器打开即可，不需要任何额外配置。电脑关机也能访问。</p>
+<p><strong>本地预览时让手机访问</strong>（调试用）：</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># 1. 查局域网 IP</span>
+ipconfig<span class="w">    </span><span class="c1"># Windows，假设是 192.168.1.2</span>
+
+<span class="c1"># 2. 绑定所有网卡启动（必须带 baseURL，否则链接会跳回 localhost）</span>
+hugo<span class="w"> </span>server<span class="w"> </span>--bind<span class="w"> </span><span class="m">0</span>.0.0.0<span class="w"> </span>--port<span class="w"> </span><span class="m">1313</span><span class="w"> </span>--baseURL<span class="w"> </span><span class="s2">"http://192.168.1.2:1313/"</span>
+
+<span class="c1"># 3. 手机连同一 WiFi，访问 http://192.168.1.2:1313/</span>
+</code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">只监听 127.0.0.1 手机访问不到</p>
+<p>默认 <code>hugo server</code> 只绑定 <code>127.0.0.1</code>（仅本机），必须加 <code>--bind 0.0.0.0</code> 才能被局域网访问。
+另外<strong>必须同时传 baseURL</strong>，否则页面内链接指向 <code>localhost</code>，手机上点任何链接都会失败。</p>
+</div>
+<hr />
+<h2 id="_6">第五部分：验证结果<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<h3 id="51">5.1 本地构建<a class="headerlink" href="#51" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>Pages            25
+Paginator pages   0
+Aliases           7
+Total in 904 ms
+文件数           33
+</code></pre></div>
+<h3 id="52">5.2 链接正确性<a class="headerlink" href="#52" title="Permanent link">&para;</a></h3>
+<p>所有内部链接均带 <code>/blog/</code> 前缀，无 <code>example.com</code> 残留：</p>
+<div class="highlight"><pre><span></span><code>https://suixinhub.github.io/blog/
+https://suixinhub.github.io/blog/about/
+https://suixinhub.github.io/blog/archives/
+https://suixinhub.github.io/blog/tags/
+https://suixinhub.github.io/blog/posts/hello-world/
+https://suixinhub.github.io/blog/posts/hugo-guide/
+https://suixinhub.github.io/blog/index.xml
+https://suixinhub.github.io/knowledge-base/     ← 知识库外链
+</code></pre></div>
+<h3 id="53">5.3 线上实测<a class="headerlink" href="#53" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>首页</td>
+<td>HTTP 200，8738 B，0.57 s</td>
+</tr>
+<tr>
+<td>文章页</td>
+<td>HTTP 200</td>
+</tr>
+<tr>
+<td>归档页</td>
+<td>HTTP 200</td>
+</tr>
+<tr>
+<td>CSS 资源</td>
+<td>HTTP 200</td>
+</tr>
+<tr>
+<td>知识库链接</td>
+<td>页面内存在 2 处</td>
+</tr>
+<tr>
+<td>仓库状态</td>
+<td><code>suixinhub/blog</code>，公开，Pages 已启用</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_7">第六部分：方案价值总结<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<h3 id="61">6.1 最终成果<a class="headerlink" href="#61" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>博客地址</td>
+<td><a href="https://suixinhub.github.io/blog/">https://suixinhub.github.io/blog/</a></td>
+</tr>
+<tr>
+<td>仓库</td>
+<td><a href="https://github.com/suixinhub/blog">https://github.com/suixinhub/blog</a></td>
+</tr>
+<tr>
+<td>知识库</td>
+<td><a href="https://suixinhub.github.io/knowledge-base/">https://suixinhub.github.io/knowledge-base/</a></td>
+</tr>
+<tr>
+<td>搭建耗时</td>
+<td>约 30 分钟（含排错）</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>0 元</td>
+</tr>
+<tr>
+<td>运维成本</td>
+<td>写完文章 <code>git push</code> 即可，无需其他操作</td>
+</tr>
+</tbody>
+</table>
+<h3 id="62">6.2 这套方案解决了什么<a class="headerlink" href="#62" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>电脑关机也能访问</strong> —— 网站由 GitHub 服务器托管，7×24 在线</li>
+<li><strong>手机随时能看</strong> —— 全球 CDN，手机 4G 下也能秒开</li>
+<li><strong>网址永久不变</strong> —— 不会像隧道方案那样每次重启都换地址</li>
+<li><strong>完全免费</strong> —— 不需要买域名、不需要买服务器</li>
+<li><strong>数据完全属于你</strong> —— 纯文本 Markdown 在你自己的 Git 仓库里</li>
+<li><strong>版本可回滚</strong> —— 任何改动都有 Git 历史，写错了能恢复</li>
+</ol>
+<h3 id="63">6.3 后续可扩展方向<a class="headerlink" href="#63" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>方向</th>
+<th>做法</th>
+<th>成本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>绑定自定义域名</td>
+<td>仓库 Settings → Pages → Custom domain</td>
+<td>域名年费</td>
+</tr>
+<tr>
+<td>评论功能</td>
+<td>接入 Giscus（基于 GitHub Discussions）</td>
+<td>免费</td>
+</tr>
+<tr>
+<td>访问统计</td>
+<td>接入 Google Analytics 或 Umami</td>
+<td>免费</td>
+</tr>
+<tr>
+<td>图片优化</td>
+<td>Hugo 内置图片处理 + 资源目录</td>
+<td>免费</td>
+</tr>
+<tr>
+<td>全文搜索</td>
+<td>PaperMod 已内置（本地搜索）</td>
+<td>已具备</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_8">附录：常用命令速查<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><span class="c1"># ── 本地操作 ──</span>
+hugo<span class="w"> </span>server<span class="w">                          </span><span class="c1"># 本地预览（仅本机）</span>
+hugo<span class="w"> </span>server<span class="w"> </span>--bind<span class="w"> </span><span class="m">0</span>.0.0.0<span class="w">           </span><span class="c1"># 局域网可访问</span>
+hugo<span class="w"> </span>server<span class="w"> </span>-D<span class="w">                       </span><span class="c1"># 包含草稿文章</span>
+hugo<span class="w"> </span>--minify<span class="w">                        </span><span class="c1"># 生产构建</span>
+hugo<span class="w"> </span>new<span class="w"> </span>content<span class="w"> </span>content/posts/x.md<span class="w">  </span><span class="c1"># 新建文章</span>
+
+<span class="c1"># ── Git 发布 ──</span>
+git<span class="w"> </span>status<span class="w">                           </span><span class="c1"># 查看改动</span>
+git<span class="w"> </span>add<span class="w"> </span>-A<span class="w">                           </span><span class="c1"># 暂存全部</span>
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"说明"</span><span class="w">                  </span><span class="c1"># 提交</span>
+git<span class="w"> </span>push<span class="w">                             </span><span class="c1"># 推送（自动部署）</span>
+git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>-5<span class="w">                 </span><span class="c1"># 查看历史</span>
+
+<span class="c1"># ── 验证 ──</span>
+curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://suixinhub.github.io/blog/
+hugo<span class="w"> </span>version<span class="w">                         </span><span class="c1"># 查看 Hugo 版本</span>
+</code></pre></div>
+<hr />
+<p><strong>文档创建时间</strong>：2026-12-06
+<strong>最后验证</strong>：线上各页面均返回 HTTP 200，Actions 自动部署成功</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
